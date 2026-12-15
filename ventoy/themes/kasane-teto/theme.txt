@@ -1,0 +1,104 @@
+# =====================================================================
+# Kasane Teto // Hyprland Rice for Ventoy v6
+# =====================================================================
+
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#09070a"
+terminal-font: "DejaVu Sans Regular 14"
+terminal-box: "terminal_box_*.png"
+terminal-left: "15%"
+terminal-top: "14%"
+terminal-width: "70%"
+terminal-height: "70%"
+terminal-border: "0"
+
+# 1. ГЛАВНОЕ ОКНО МЕНЮ (опущено до 14%, чтобы верхние надписи были строго НАД ним)
++ boot_menu {
+    left = 15%
+    top = 14%
+    width = 70%
+    height = 70%
+    
+    menu_pixmap_style = "menu_*.png"
+    selected_item_pixmap_style = "select_*.png"
+    
+    item_font = "DejaVu Sans Regular 16"
+    item_color = "#f2eef5"
+    selected_item_font = "DejaVu Sans Bold 17"
+    selected_item_color = "#ffffff"
+    
+    item_height = 42
+    item_padding = 24
+    item_spacing = 12
+    icon_width = 24
+    icon_height = 24
+    item_icon_space = 14
+    
+    scrollbar = true
+    scrollbar_width = 8
+    scrollbar_thumb = "slider_*.png"
+}
+
+# 2. ПРАВЫЙ ВЕРХНИЙ СТАТУС (UEFI, RAM, время 04:01 — оставлено как было)
++ label {
+    left = 50%
+    top = 5%
+    width = 35%
+    height = 28
+    align = "right"
+    text = "MODE: UEFI/LEGACY  |  RAM: OK  |  04:01"
+    color = "#00ffcc"
+    font = "DejaVu Sans Bold 14"
+}
+
+# 3. НЕОНОВАЯ НАДПИСЬ KASANE TETO // ARCH-0401 НА САМОМ ВЕРХНЕМ СЛОЕ НАД ЦЕНТРОМ МЕНЮ
++ label {
+    left = 15%
+    top = 8%
+    width = 70%
+    height = 28
+    align = "center"
+    text = "[ KASANE TETO  //  ARCH-0401 ]"
+    color = "#ff2a6d"
+    font = "DejaVu Sans Bold 17"
+}
+
+# 4. БЕЛАЯ НАДПИСЬ ISO_SELECT ПРЯМО НА ВЕРХНЕЙ ГРАНИЦЕ МЕНЮ
++ label {
+    left = 16%
+    top = 11%
+    width = 68%
+    height = 24
+    align = "left"
+    text = ">> ISO_SELECT // CHOOSE BOOT IMAGE"
+    color = "#ffffff"
+    font = "DejaVu Sans Bold 14"
+}
+
+# 5. НИЖНИЕ ПОДСКАЗКИ УПРАВЛЕНИЯ (оставлено как было)
++ label {
+    left = 10%
+    top = 86%
+    width = 80%
+    height = 26
+    align = "center"
+    text = "[UP/DOWN] SELECT   [ENTER] BOOT   [F2] BROWSE   [F4] LOCAL OS   [F5] TOOLS"
+    color = "#00ffcc"
+    font = "DejaVu Sans Bold 14"
+}
+
+# 6. ПОЛОСА ТАЙМЕРА АВТОЗАГРУЗКИ (оставлено как было)
++ progress_bar {
+    id = "__timeout__"
+    left = 25%
+    top = 91%
+    width = 50%
+    height = 18
+    text = ">> AUTO-BOOT IN %d SEC // TET0-TERM _"
+    text_color = "#ffffff"
+    font = "DejaVu Sans Bold 12"
+    fg_color = "#ff2a6d"
+    bg_color = "#141116"
+    border_color = "#ff7597"
+}

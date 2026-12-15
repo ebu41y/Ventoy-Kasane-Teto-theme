@@ -1,0 +1,10 @@
+{
+    "theme": {
+        "file": "/ventoy/themes/kasane-teto/theme.txt",
+        "gfxmode": "1920x1080",
+        "display_mode": "GUI",
+        "ventoy_left": "5%",
+        "ventoy_top": "95%",
+        "ventoy_color": "#ff85a6"
+    }
+}
